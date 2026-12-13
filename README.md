@@ -11,5 +11,6 @@ Systems Development Student at IFPR
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscodium/vscodium-original.svg" width="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40"/>
 
 ## GitHub Stats
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=ArthurResearch&layout=compact&hide_title=true&langs_count=5&theme=blue_navy)](https://github-stats-extended.vercel.app/api/top-langs?username=ArthurResearch&layout=compact&hide_title=true&langs_count=5&theme=blue_navy)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ArthurResearch&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=blue_navy)](https://github-stats-extended.vercel.app/api?username=ArthurResearch&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=blue_navy)
+<!-- [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ArthurResearch&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=blue_navy)](https://github-stats-extended.vercel.app/api?username=ArthurResearch&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=blue_navy) -->
